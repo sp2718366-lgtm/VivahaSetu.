@@ -1,0 +1,120 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="MatrimonyWebsite.Site" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title>VivahaSetu - Find Your Life Partner</title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5; 
+
+        }
+        .header {
+            background-color: #d63384;
+            color: white; 
+            padding: 15px 0; 
+
+        }
+        .container { max-width: 1200px; 
+                     margin: 0 auto; 
+                     padding: 0 20px;
+
+        }
+        .nav { display: flex; 
+               justify-content: space-between; 
+               align-items: center;
+
+        }
+        .logo { font-size: 24px; 
+                font-weight: bold; 
+
+        }
+        .nav-links a { color: white;
+                       text-decoration: none; 
+                       margin: 0 15px; 
+
+        }
+        .nav-links a:hover {
+            text-decoration: underline; 
+
+        }
+        .content { min-height: 500px; 
+                   padding: 20px 0; 
+
+        }
+        .footer { background-color: #333; 
+                  color: white; 
+                  text-align: center;
+                  padding: 20px 0; 
+
+        }
+        .btn { background-color: #d63384; 
+               color: white; 
+               padding: 10px 20px; 
+               border: none; 
+               border-radius: 5px; 
+               cursor: pointer; 
+               text-decoration: none;
+               display: inline-block; 
+
+        }
+        .btn:hover { 
+            background-color: #b02a5b; 
+
+        }
+        .card { background: white; 
+                border-radius: 10px; 
+                padding: 20px; 
+                margin: 10px 0; 
+                box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+
+            <div class="header">
+            <div class="container">
+                <div class="nav">
+                    <div class="logo">💕 VivahaSetus</div>
+                    <div class="nav-links">
+                        <a href="Default.aspx">Home</a>
+                        <a href="Search.aspx">Search</a>
+                        <a href="Register.aspx">Register</a>
+                        <a href="Login.aspx">Login</a>
+                        <asp:LinkButton ID="lnkLogout" runat="server" OnClick="lnkLogout_Click" Visible="false">Logout</asp:LinkButton>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="content">
+            <div class="container">
+                <asp:ContentPlaceHolder ID="MainContent" runat="server">
+                </asp:ContentPlaceHolder>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <div class="container">
+                <p>&copy; 2025 VivahaSetu. All rights reserved.</p>
+            </div>
+        </div>
+        </div>
+    </form>
+</body>
+</html>
